@@ -1,0 +1,7 @@
+{
+  "name": "SOTUCHOC SafetyGuard",
+  "description": "Tableau de bord de sécurité industrielle intelligent pour SOTUCHOC, intégrant le suivi des incidents, la surveillance IoT simulée et l'assistance IA Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
